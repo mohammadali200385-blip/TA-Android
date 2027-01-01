@@ -1,5 +1,12 @@
 {
   "appId": "com.ta.platform",
   "appName": "منصة TA",
-  "webDir": "www"
+  "webDir": "www",
+  "server": {
+    "url": "https://micron5b.pythonanywhere.com/",
+    "cleartext": false,
+    "allowNavigation": [
+      "micron5b.pythonanywhere.com"
+    ]
+  }
 }
